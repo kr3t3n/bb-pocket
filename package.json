@@ -11,14 +11,17 @@
     "build:pwa": "node build.mjs"
   },
   "dependencies": {
-    "dompurify": "^3.2.7",
+    "dompurify": "^3.5.2",
     "marked": "^16.3.0",
-    "zod": "^4.3.6"
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "esbuild": "^0.25.10",
     "@playwright/test": "^1.55.1",
     "@get-bb/plugin-sdk": "0.5.29"
+  },
+  "overrides": {
+    "cross-spawn": "^7.1.2"
   },
   "description": "A fast, installable mobile PWA for BB threads, tasks and projects.",
   "repository": {
